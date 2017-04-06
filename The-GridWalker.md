@@ -10,7 +10,7 @@ returns a Path, which has a distance and a Vector of PathSection (basically step
 
 `public Path getClosestPelletPath(int fromX, int fromY) `
 
-allows you get get the path from point "from" to the closes pellet.
+allows you get get the path from point "from" to the closes pellet. All shortest paths are calculated using Dijkstra's shortest path algorithm.
 
 Check out the [AIPlayerAvoider](https://github.com/jonasberlinma/AI-Pacman/blob/master/src/main/java/edu/ucsb/cs56/projects/games/pacman/AIPlayerAvoider.java) for a simple implementation using the GridWalker.
 
