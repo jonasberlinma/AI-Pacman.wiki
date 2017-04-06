@@ -1,0 +1,1 @@
+To play a game which doesn't learn, but just uses a set of predetermined rules you can just implement a AIPlayer. Do to this subclass 
