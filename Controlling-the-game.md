@@ -13,3 +13,5 @@ to press keys, just like you would on the keyboard. The argument has to be one o
 `pressKey(KeyEvent.VK_RIGHT); // To go up`
 
 `pressKey(KeyEvent.VK_UP); // To go down`
+
+Check out the [AIPlayerRandom](https://github.com/jonasberlinma/AI-Pacman/blob/master/src/main/java/edu/ucsb/cs56/projects/games/pacman/AIPlayerRandom.java) that brilliantly just presses random keys.
