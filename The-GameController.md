@@ -1,1 +1,1 @@
-The GameController
+The GameController![GameController](https://github.com/jonasberlinma/AI-Pacman/blob/master/GameController.PNG)
