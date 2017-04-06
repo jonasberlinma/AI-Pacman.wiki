@@ -1,0 +1,1 @@
+The board can be thought of as a graph with nodes and edges. 
