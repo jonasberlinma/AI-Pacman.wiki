@@ -8,6 +8,9 @@ used to write the board as a graph. Edges and nodes are written to separate file
 
 returns a Path, which has a distance and a Vector of PathSection (basically steps between points) that you need to take to get from "from" to "to".
 
+`public Path getClosestPelletPath(int fromX, int fromY) `
+
+allows you get get the path from point "from" to the closes pellet.
 
 
 
