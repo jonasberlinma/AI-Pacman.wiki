@@ -8,4 +8,4 @@ on the trainer gets called. When the trainer is happy with the model it can call
 
 `protected void setNewModel(AIModel newModel)`
 
-to tell the [GameController](https://github.com/jonasberlinma/AI-Pacman/blob/master/src/main/java/edu/ucsb/cs56/projects/games/pacman/GameController.java) to start using the new model.
+to tell the [GameController](https://github.com/jonasberlinma/AI-Pacman/blob/master/src/main/java/edu/ucsb/cs56/projects/games/pacman/GameController.java) to start using the new model both for background games and for the foreground game.
