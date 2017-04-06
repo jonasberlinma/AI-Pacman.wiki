@@ -1,1 +1,1 @@
-The board can be thought of as a graph with nodes and edges. An example of ![board level 1](https://github.com/jonasberlinma/AI-Pacman/blob/master/Board1Graph.pdf)
+The board can be thought of as a graph with nodes and edges. Here is an example of [board level 1](https://github.com/jonasberlinma/AI-Pacman/blob/master/Board1Graph.pdf). The nodes are marked with x-y location of the board. This view of the board is used by the GridWalker to calculate shortest paths.
