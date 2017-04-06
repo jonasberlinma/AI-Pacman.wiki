@@ -2,4 +2,4 @@ To play a game which doesn't learn, but just uses a set of predetermined rules y
 
 `	protected abstract void dataEvent(Grid grid, DataEvent dataEvent);`
 
-Take a look at the 
+Take a look at the [DataEvent](https://github.com/jonasberlinma/AI-Pacman/blob/master/src/main/java/edu/ucsb/cs56/projects/games/pacman/DataEvent.java) and notice that it has different event types depending on what happened. This is probably your first level of switch in an implementation. The 
