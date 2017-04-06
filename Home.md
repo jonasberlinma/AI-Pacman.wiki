@@ -5,3 +5,4 @@ Welcome to the AI-Pacman wiki! The following information pages should give you a
 
 [Implementing a fixed logic player](https://github.com/jonasberlinma/AI-Pacman/wiki/Implementing-an-AIPlayer-with-immutable-logic-(no-learning))
 
+[Using the GridWalker](https://github.com/jonasberlinma/AI-Pacman/wiki/The-GridWalker)
