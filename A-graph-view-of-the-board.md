@@ -1,1 +1,1 @@
-The board can be thought of as a graph with nodes and edges. 
+The board can be thought of as a graph with nodes and edges. An example of ![board level 1](https://github.com/jonasberlinma/AI-Pacman/blob/master/Board1Graph.pdf)
