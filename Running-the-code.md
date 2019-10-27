@@ -1,3 +1,5 @@
+Note that the Nd4j package crashes with Oracle JDKs. Use the latest version of OpenJDK.
+
 You can run the code in any of the following ways.
 
 At the command line:
