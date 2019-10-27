@@ -1,0 +1,1 @@
+Note: Make sure you use OpenJDK as Nd4j will crash with Oracle JDKs.
